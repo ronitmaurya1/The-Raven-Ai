@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Raven | AI of the Seven Kingdoms</title>
+
+<link rel="stylesheet" href="style.css" />
+
+<!-- Medieval / GoT-style fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- Markdown rendering -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/11.1.1/marked.min.js"></script>
+<!-- Code syntax highlighting -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h1 class="logo">🐉 THE RAVEN</h1>
+      <p class="tagline">A Song of Code and Fire</p>
+      <button id="clearBtn" class="clear-btn">🔥 Burn the Scrolls</button>
+    </aside>
+
+    <!-- Main chat area -->
+    <main class="chat-area">
+
+      <div id="chatWindow" class="chat-window">
+        <!-- Messages get injected here by script.js -->
+      </div>
+
+      <!-- Loading indicator (typing dots) -->
+      <div id="loadingIndicator" class="loading-indicator hidden">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Input box -->
+      <form id="chatForm" class="chat-input-form">
+        <textarea
+          id="userInput"
+          placeholder="Send a raven... (Enter to send, Shift+Enter for new line)"
+          rows="1"
+        ></textarea>
+        <button type="submit" id="sendBtn" title="Send">🐦</button>
+      </form>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
